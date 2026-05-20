@@ -6,7 +6,7 @@ Plugin URI: https://github.com/joerivanveen/ruigehond-embed
 Description: Embed selected urls from your website elsewhere
 Version: 1.4.2
 Requires at least: 6.0
-Tested up to: 6.9
+Tested up to: 7.0
 Requires PHP: 7.4
 Author: Joeri van Veen
 Author URI: https://wp-developer.eu
