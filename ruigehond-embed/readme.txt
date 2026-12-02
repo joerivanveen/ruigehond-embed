@@ -5,7 +5,7 @@ Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=hallo
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.4.2
+Stable tag: 1.4.3
 License: GPLv3
 
 Prevent your site from being embedded. Select specific urls that may be embedded from specific origins.
@@ -73,6 +73,8 @@ Install the plugin by clicking ‘Install now’ below, or the ‘Download’ bu
 1. Setting screen with one embed entry consisting of the title, the (local) url to embed and a list of authorized embedders (only 1).
 
 == Changelog ==
+
+1.4.3: prevent error on first save
 
 1.4.2: redirect using 301 to root for relative url
 
